@@ -1,0 +1,5 @@
+{
+  "vpc_cidr": "10.0.0.0/16",
+  "lambda_memory": 512,
+  "rds_size": "db.r6g.large"
+}
